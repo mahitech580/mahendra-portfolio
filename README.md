@@ -1,6 +1,6 @@
 # Mahi / Dev — Interactive Portfolio
 
-Personal portfolio for **Mahendra Sai Kondaveeti (Mahi)**, a 2026 Computer Science graduate exploring software engineering, Python, AI/ML, backend development and expressive web interfaces.
+Personal portfolio for **Mahendra Sai Kondaveeti (Mahi)**, currently working as a **Software Developer Intern at Infy Inno Tech** in Gachibowli, Hyderabad. A 2026 B.Tech CSE graduate focused on software engineering, Python, AI/ML, backend development and expressive web interfaces.
 
 **Live site:** https://mahendrasai.netlify.app/  
 **GitHub Pages mirror:** https://mahitech580.github.io/mahendra-portfolio/  
@@ -21,7 +21,7 @@ The portfolio uses an independent monochrome editorial system: oversized typogra
 - **Oversized editorial hero typography**, metallic gradient text, profile portrait masking, and pointer-responsive depth.
 - **Scroll progress, active navigation and reveal-on-scroll transitions.**
 - **Scroll-expanding media frame** that grows as the visitor moves through the showcase.
-- **Scroll-friendly vertical journey timeline** covering the 2022–2026 CSE degree, applied AI/ML project work, full-stack product builds, and the transition into a current software-development internship.
+- **Scroll-friendly vertical journey timeline** covering the 2022–2026 CSE degree, applied AI/ML project work, full-stack product builds, and the current Software Developer Intern role at Infy Inno Tech.
 - **Interactive 3D project wheel** with manual previous/next controls, pointer drag, ← / → navigation while the Projects section is visible, wrapping selection, and selected-project details.
 - **Image-first project atlas** with twelve editorial project cards, category filters for product, AI/ML, GenAI and data/SQL, topic-matched artwork, responsive layouts and one-click links into the matching project detail modal.
 - **Project inspection modal** with live/source links, focus handling and Escape-to-close behavior.
