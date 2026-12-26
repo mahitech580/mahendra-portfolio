@@ -1,6 +1,6 @@
 # Mahi / Dev
 
-> Personal portfolio of Mahendra Sai Kondaveeti, a 2026 Computer Science graduate focused on software engineering, Python, AI/ML, backend systems, and interactive web experiences.
+> Personal portfolio of Mahendra Sai Kondaveeti, currently a Software Developer Intern at Infy Inno Tech in Gachibowli, Hyderabad. He completed a B.Tech in Computer Science & Engineering in 2026 and builds across software engineering, Python, AI/ML, backend systems, and interactive web experiences.
 
 ## Current experience
 - Software Developer Intern at Infy Inno Tech, Gachibowli, Hyderabad — November 2026 to present.

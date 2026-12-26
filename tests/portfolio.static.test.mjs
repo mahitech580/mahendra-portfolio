@@ -308,6 +308,15 @@ test("journey is a normal vertical narrative and arrow navigation is page-wide o
 });
 
 
+test("current professional role is the primary profile positioning", () => {
+  assert.ok(html.includes("Software Developer Intern at Infy Inno Tech"), "hero/About should identify the current role");
+  assert.ok(html.includes("Gachibowli, Hyderabad"), "current role should include its location");
+  assert.ok(html.includes("NOV 2026 — PRESENT"), "current journey milestone should show the correct dates");
+  assert.ok(!html.includes("AVAILABLE FOR ENTRY-LEVEL OPPORTUNITIES"), "hero should no longer present the profile as seeking a first role");
+  assert.ok(!html.includes("READY FOR THE FIRST ENGINEERING ROLE"), "journey should reflect the current internship");
+  assert.ok(!html.includes("Open to fresher roles"), "timeline should not describe the user as seeking a first role");
+});
+
 test("final text accents are present and the obsolete profile code card is removed", () => {
   assert.ok(!html.includes("PROFILE.JSON"), "remove PROFILE.JSON label");
   assert.ok(!html.includes('class="code-sticker"'), "remove the full builder code sticker");
