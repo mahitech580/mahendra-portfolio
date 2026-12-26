@@ -18,12 +18,12 @@ test("core page, portrait, resume and form load", async ({ page }) => {
   const pageErrors = [];
   page.on("pageerror", error => pageErrors.push(error.message));
 
-  await expect(page).toHaveTitle(/Mahi.*Software Engineer/);
+  await expect(page).toHaveTitle(/Mahi.*Software Developer Intern/);
   await expect(page.locator("h1")).toHaveCount(1);
   await expect(page.locator(".hero-portrait")).toBeVisible();
   await expect.poll(() => page.locator(".hero-portrait").evaluate(image => image.naturalWidth)).toBeGreaterThan(0);
 
-  await expect(page.locator('a[href="files/Mahendra_Resume_Python__.pdf"]').first()).toBeVisible();
+  await expect(page.locator('a[href="files/Mahendra_Resume_Updated.pdf"]').first()).toBeVisible();
   const form = page.locator('form[action="https://formspree.io/f/mldlkkjg"]');
   await expect(form).toHaveAttribute("method", /post/i);
   await expect(form.locator('[name="name"]')).toHaveAttribute("required", "");
@@ -288,7 +288,7 @@ test("journey reads top-to-bottom without pinned horizontal scroll", async ({ pa
   await journey.scrollIntoViewIfNeeded();
   await expect(journey.locator(".journey-item")).toHaveCount(4);
   await expect(journey.getByRole("heading", { name: "Build the fundamentals." })).toBeVisible();
-  await expect(journey.getByRole("heading", { name: "Contribute, learn, and ship with a team." })).toBeVisible();
+  await expect(journey.getByRole("heading", { name: "Growing as a software developer." })).toBeVisible();
   await expect(page.locator("#journeyTrack")).toHaveCount(0);
 });
 
