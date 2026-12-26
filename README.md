@@ -4,7 +4,7 @@ Personal portfolio for **Mahendra Sai Kondaveeti (Mahi)**, currently working as 
 
 **Live site:** https://mahendrasai.netlify.app/  
 **GitHub Pages mirror:** https://mahitech580.github.io/mahendra-portfolio/  
-**Resume:** [Mahendra_Resume_Python__.pdf](files/Mahendra_Resume_Python__.pdf)
+**Resume:** [Mahendra_Resume_Updated.pdf](files/Mahendra_Resume_Updated.pdf)
 
 ## Current professional experience
 
@@ -104,7 +104,7 @@ mahendra-portfolio/
 ├── img/
 │   └── Professional Portrait in a Modern Office.png  # personal portrait only
 └── files/
-    └── Mahendra_Resume_Python__.pdf
+    └── Mahendra_Resume_Updated.pdf
 ```
 
 ## Backup
