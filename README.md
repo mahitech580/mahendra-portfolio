@@ -39,7 +39,7 @@ The portfolio uses an independent monochrome editorial system: oversized typogra
 The 12 cards link to their matching public repositories. Live links are only shown for projects with a configured demo URL; projects without a demo link open the source repository.
 
 1. **AVERIS** — simulated healthcare-operations product UI.
-2. **TripPilot** — responsive travel planning experience.
+2. **ChaloYatra** — local-first trip planning, budgets and packing checklist export.
 3. **Deepfake Video Detection** — CNN and frequency-domain media analysis.
 4. **NodeAI Studio** — AI-assisted developer workspace.
 5. **Crop Yield Prediction** — agricultural prediction and recommendation workflow.

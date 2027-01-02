@@ -101,17 +101,17 @@ test("personal portrait stays fixed when the cursor moves across the hero", asyn
 test("project next, card click, modal links and Escape all work", async ({ page }) => {
   await page.locator("#wheelNext").click();
   await expect(page.locator("#workIndex")).toHaveText("02");
-  await expect(page.locator("#selectedProjectTitle")).toHaveText("TripPilot");
+  await expect(page.locator("#selectedProjectTitle")).toHaveText("ChaloYatra");
 
   await page.locator('#projectWheel .wheel-card[data-index="1"]').click();
   await expect(page.locator("#projectModal")).toHaveClass(/is-open/);
-  await expect(page.locator("#modalTitle")).toHaveText("TripPilot");
+  await expect(page.locator("#modalTitle")).toHaveText("ChaloYatra");
   await expect(page.locator("#modalClose")).toBeFocused();
 
   const links = page.locator("#modalLinks a");
   await expect(links).toHaveCount(2);
-  await expect(links.nth(0)).toHaveAttribute("href", "https://mahitech580.github.io/TripPilot-Travel-Planner/");
-  await expect(links.nth(1)).toHaveAttribute("href", "https://github.com/mahitech580/TripPilot-Travel-Planner");
+  await expect(links.nth(0)).toHaveAttribute("href", "https://mahitech580.github.io/ChaloYatra/");
+  await expect(links.nth(1)).toHaveAttribute("href", "https://github.com/mahitech580/ChaloYatra");
 
   await page.keyboard.press("Escape");
   await expect(page.locator("#projectModal")).not.toHaveClass(/is-open/);
@@ -122,7 +122,7 @@ test("project wheel responds to arrow keys and Enter", async ({ page }) => {
   await page.locator("#wheelViewport").focus();
   await page.keyboard.press("ArrowRight");
   await expect(page.locator("#workIndex")).toHaveText("02");
-  await expect(page.locator("#selectedProjectTitle")).toHaveText("TripPilot");
+  await expect(page.locator("#selectedProjectTitle")).toHaveText("ChaloYatra");
   await page.keyboard.press("Enter");
   await expect(page.locator("#projectModal")).toHaveClass(/is-open/);
 });
@@ -165,7 +165,7 @@ test("Selected Work preview automatically advances after five seconds", async ({
   await expect(page.locator("#liquidLabel")).toHaveText("AVERIS / PROJECT 01");
   await page.waitForTimeout(5_250);
   await expect(page.locator("#workIndex")).toHaveText("02", { timeout: 2_000 });
-  await expect(page.locator("#selectedProjectTitle")).toHaveText("TripPilot");
+  await expect(page.locator("#selectedProjectTitle")).toHaveText("ChaloYatra");
   await expect(page.locator("#liquidFallback")).toHaveAttribute("src", /photo-1464822759023-fed622ff2c3b/);
 });
 
@@ -273,7 +273,7 @@ test("arrow keys navigate projects across the whole projects section and wrap at
   await page.locator(".work-heading h2").click({ position: { x: 12, y: 12 } });
   await page.keyboard.press("ArrowRight");
   await expect(page.locator("#workIndex")).toHaveText("02");
-  await expect(page.locator("#selectedProjectTitle")).toHaveText("TripPilot");
+  await expect(page.locator("#selectedProjectTitle")).toHaveText("ChaloYatra");
   await page.keyboard.press("ArrowLeft");
   await expect(page.locator("#workIndex")).toHaveText("01");
   await expect(page.locator("#selectedProjectTitle")).toHaveText("AVERIS");

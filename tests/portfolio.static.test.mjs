@@ -74,7 +74,7 @@ test("all twelve project cards link to their individual source repositories", ()
   assert.equal(cards.length, 12, "expected twelve project cards");
   const expected = new Map([
     ["AVERIS", "https://github.com/mahitech580/averis"],
-    ["TripPilot", "https://github.com/mahitech580/TripPilot-Travel-Planner"],
+    ["ChaloYatra", "https://github.com/mahitech580/ChaloYatra"],
     ["Deepfake Video Detection", "https://github.com/mahitech580/deepfake-video-detection"],
     ["NodeAI Studio", "https://github.com/mahitech580/NodeAI-Studio"],
     ["Crop Yield Prediction", "https://github.com/mahitech580/crop-yield-predictor"],
@@ -171,7 +171,7 @@ test("image-first project atlas includes all twelve projects and preserves the r
   const gallery = [...html.matchAll(/<button class="project-gallery-card\b[^"]*"[^>]*data-project-index="(\d+)"[^>]*>[\s\S]*?<\/button>/g)];
   assert.equal(gallery.length, 12, "expected twelve visual case-file cards");
   assert.deepEqual(gallery.map(match => Number(match[1])), Array.from({ length: 12 }, (_, index) => index));
-  for (const name of ["AVERIS", "TripPilot", "Deepfake Video Detection", "NodeAI Studio", "Crop Yield Prediction", "VoxGenAI", "StockFlow", "DataVision Intelligence", "CINEPLAY", "Banking &amp; Financial Transaction Management", "LastMileIQ SQL", "AI Resume Analyzer"]) {
+  for (const name of ["AVERIS", "ChaloYatra", "Deepfake Video Detection", "NodeAI Studio", "Crop Yield Prediction", "VoxGenAI", "StockFlow", "DataVision Intelligence", "CINEPLAY", "Banking &amp; Financial Transaction Management", "LastMileIQ SQL", "AI Resume Analyzer"]) {
     assert.ok(gallery.some(match => match[0].includes(name)), "missing gallery project " + name);
   }
   assert.ok(html.includes('src="img/Professional%20Portrait%20in%20a%20Modern%20Office.png"'), "requested personal portrait must remain unchanged");
